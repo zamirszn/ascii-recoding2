@@ -9,7 +9,7 @@ func StackTwo(top []string, bottom []string) []string {
 
 func StackAll(blocks [][]string) []string {
 	res := []string{}
-	for _, v := range blocks{
+	for _, v := range blocks {
 		res = StackTwo(res, v)
 	}
 	return res

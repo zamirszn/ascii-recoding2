@@ -1,4 +1,3 @@
-
 package main
 
 import "strings"
@@ -10,7 +9,7 @@ func TrimArtRows(rows []string) []string {
 			res[i] = v
 			continue
 		}
-	res[i] = strings.TrimRight(v, " ")
-		}
+		res[i] = strings.TrimRight(v, " ")
+	}
 	return res
 }

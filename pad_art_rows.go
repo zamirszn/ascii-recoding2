@@ -7,13 +7,13 @@ func PadArtRows(rows []string, width int) []string {
 		return rows
 	}
 	res := make([]string, len(rows))
-		for i, v := range rows {
-			padding := width - len(v)
-				if padding > 0 {
-					res[i] = v + strings.Repeat(" ", padding)
-				} else {
-					res[i] = v
-				}
+	for i, v := range rows {
+		padding := width - len(v)
+		if padding > 0 {
+			res[i] = v + strings.Repeat(" ", padding)
+		} else {
+			res[i] = v
 		}
-		return res
 	}
+	return res
+}
